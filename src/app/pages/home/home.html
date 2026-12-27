@@ -1,0 +1,77 @@
+<main id="container">
+  <header id="profile">
+    <img [src]="avatar()" alt="Imagem do perfil" />
+    <h1>Messias Lima</h1>
+  </header>
+
+  <div id="switch">
+    <button
+      type="button"
+      (click)="toggleTheme()"
+      aria-label="Alternar modo claro e escuro"
+    ></button>
+    <span></span>
+  </div>
+
+  <ul>
+    <li>
+      <a href="https://github.com/MessiasLim" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-github"></ion-icon>GitHub
+      </a>
+    </li>
+    <li>
+      <a
+        href="https://www.linkedin.com/in/messias-nascimento-lima/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <ion-icon name="logo-linkedin"></ion-icon>LinkedIn
+      </a>
+    </li>
+    <li>
+      <a routerLink="/erro"> <ion-icon name="folder-outline"></ion-icon>Portfólio </a>
+    </li>
+    <li>
+      <a href="mailto:messias.limatech@gmail.com" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="mail-outline"></ion-icon>Contato
+      </a>
+    </li>
+  </ul>
+
+  <section id="social-links">
+    <a
+      href="https://www.instagram.com/messias.lima_?igsh=ajRpMHM1cXZ5c3oz"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Instagram"
+    >
+      <ion-icon name="logo-instagram"></ion-icon>
+    </a>
+    <a
+      href="https://www.facebook.com/share/1bpJh4NC5R/"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Facebook"
+    >
+      <ion-icon name="logo-facebook"></ion-icon>
+    </a>
+    <a
+      href="https://www.tiktok.com/@messias.lima_"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="TikTok"
+    >
+      <ion-icon name="logo-tiktok"></ion-icon>
+    </a>
+    <a
+      href="https://discordapp.com/users/1316418756221599866"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Discord"
+    >
+      <ion-icon name="logo-discord"></ion-icon>
+    </a>
+  </section>
+
+  <footer>"O amanhã é o resultado do que foi construído hoje."</footer>
+</main>
